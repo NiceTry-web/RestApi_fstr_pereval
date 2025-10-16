@@ -1,0 +1,5 @@
+main.py — FastAPI приложение
+
+.env.example — пример настроек окружения
+
+migration.sql — SQL-скрипт для добавления поля status 
